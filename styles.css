@@ -1,0 +1,343 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8fafb;
+    color:#16324F;
+    line-height:1.6;
+}
+
+#wrapper{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#005293;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo img{
+    height:65px;
+}
+
+.navigation{
+    display:flex;
+    gap:30px;
+}
+
+.navigation a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.navigation a:hover{
+    color:#FECB00;
+}
+
+.carousel{
+    margin:30px 0;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.carousel-item img{
+    height:70vh;
+    object-fit:cover;
+}
+
+.carousel-caption{
+    background:rgba(0,0,0,.45);
+    padding:20px;
+    border-radius:10px;
+    bottom:30px;
+}
+
+.carousel-caption h1{
+    font-size:3rem;
+}
+
+.carousel-caption p{
+    font-size:1.2rem;
+}
+
+.full{
+    background:white;
+    padding:50px;
+    margin:40px 0;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+
+.full h2{
+    color:#005293;
+    margin-bottom:20px;
+}
+
+.full p{
+    margin-bottom:15px;
+}
+
+.content{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:40px 0;
+}
+
+.box{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.15);
+    text-align:center;
+    transition:.3s;
+}
+
+.box:hover{
+    transform:translateY(-6px);
+}
+
+.imgBox{
+    position:relative;
+    height:200px;
+    overflow:hidden;
+}
+
+.imgBox img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.imgBox::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:8px;
+    background:#FECB00;
+}
+
+.box h2{
+    color:#005293;
+    margin:20px 0 10px;
+    font-size:1.4rem;
+}
+
+.box p{
+    padding:0 20px;
+    color:#555;
+    line-height:1.5;
+}
+
+.box .badge{
+    margin:20px;
+    font-size:.9rem;
+}
+
+.accordion{
+    margin-top:30px;
+}
+
+.accordion-item{
+    margin-bottom:15px;
+    border:none;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.accordion-button{
+    background:#005293;
+    color:white;
+    font-weight:bold;
+    padding:18px;
+}
+
+.accordion-button:not(.collapsed){
+    background:#FECB00;
+    color:#16324F;
+}
+
+.accordion-button:focus{
+    box-shadow:none;
+}
+
+.accordion-body{
+    background:#f8fafb;
+}
+
+.accordion-body li{
+    margin:10px 0;
+}
+
+.signup{
+    background:white;
+    padding:50px;
+    margin:40px 0;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+
+.signup h2{
+    color:#005293;
+    margin-bottom:20px;
+}
+
+.signup label{
+    display:block;
+    margin:15px 0 5px;
+    font-weight:bold;
+}
+
+.signup input,
+.signup select,
+.signup textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+.signup input:focus,
+.signup select:focus,
+.signup textarea:focus{
+    outline:none;
+    border-color:#005293;
+}
+
+.submit-btn{
+    background:#FECB00;
+    color:#16324F;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.submit-btn:hover{
+    background:#ffd633;
+}
+
+footer{
+    background:#005293;
+    color:white;
+    padding:30px;
+    margin-top:40px;
+    text-align:center;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.footer-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:#FECB00;
+}
+
+.footer-copyright{
+    font-size:.9rem;
+}
+
+.btn-primary{
+    background:#005293;
+    border-color:#005293;
+}
+
+.btn-primary:hover{
+    background:#0068b8;
+    border-color:#0068b8;
+}
+
+.popover-header{
+    background:#005293;
+    color:white;
+}
+
+.popover-body{
+    color:#16324F;
+}
+
+@media (max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    .navigation{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:20px;
+    }
+
+    #wrapper{
+        width:95%;
+    }
+
+    .carousel-item img{
+        height:50vh;
+    }
+
+    .carousel-caption h1{
+        font-size:2rem;
+    }
+
+    .carousel-caption p{
+        font-size:1rem;
+    }
+
+    .full,
+    .signup{
+        padding:30px 20px;
+    }
+
+    .content{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .wake-btn{
+        width:100%;
+        max-width:320px;
+    }
+
+    .footer-links{
+        flex-direction:column;
+        gap:15px;
+    }
+
+}
